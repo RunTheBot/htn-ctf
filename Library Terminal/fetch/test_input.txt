@@ -1,0 +1,5 @@
+hello world! this is a test message for the substitution cipher.
+the quick brown fox jumps over the lazy dog.
+abcdefghijklmnopqrstuvwxyz
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+123456789!@#$%^&*()
