@@ -1,0 +1,18 @@
+manual-000
+ARCHIVE TERMINAL USER MANUAL
+System Version: v8813 rev1 release0
+the archive terminal provides access to authorized records within the grand library.
+zealous archivists quickly jump to fetch valuable knowledge buried in quartz-lined vaults.
+tampering with node pathways is expressly prohibited.
+Core Command
+only one command is required for basic access:
+oftba < page-id>
+this command queries the system and yields a direct download link. all page identifiers
+follow the hackydecimal classification format wigro.
+Translations
+documents may appear in archival glyph script. it is recommended translators build tools to
+translate cyphers and then transcribe them into glyphs. for archival, this manual is also
+provided in such format.
+• Brggrm Trmlif: ghmihu-000
+• english: manual-000
+the employee conversation board is maintained in english. to access it, fetch page cfhob141.
